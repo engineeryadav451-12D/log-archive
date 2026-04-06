@@ -22,5 +22,5 @@ chmod +x log-archive.sh
 
 \## Project URL
 
-https://roadmap.sh/projects/log-archive
+https://roadmap.sh/projects/log-archive-tool
 
